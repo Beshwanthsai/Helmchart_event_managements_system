@@ -1,0 +1,12 @@
+apiVersion: v2
+name: event-management-system
+description: A Helm chart for Event Management System fullstack (MySQL + Backend + Frontend)
+type: application
+version: 0.1.0
+appVersion: "1.0"
+maintainers:
+  - name: Beshwanth Sai Katari
+    email: your_email@example.com
+sources:
+  - https://github.com/Beshwanthsai/Event_Management_System
+  - https://github.com/Beshwanthsai/Event_Management_Systems_frontend
